@@ -86,7 +86,7 @@ export async function deploy(deployer: HardhatEthersSigner, overrides?: Override
     );
   }
 
-  for (const name of ["OUSD+fxUSD"]) {
+  for (const name of ["fxUSD+crvUSD"]) {
     await deployment.proxyDeploy(
       "LiquidityGauge.ConvexDualFarm." + name + ".gauge",
       `SharedLiquidityGauge of ${name}`,
@@ -488,7 +488,7 @@ export async function initialize(
     }
   }
   // Setup LiquidityGauge
-  for (const name of ["OUSD+fxUSD"]) {
+  for (const name of ["fxUSD+crvUSD"]) {
     const gauge = await ethers.getContractAt(
       "SharedLiquidityGauge",
       deployment.LiquidityGauge.ConvexDualFarm[name].gauge,
