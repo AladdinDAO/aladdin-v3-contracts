@@ -166,6 +166,9 @@
       },
       "OUSD+fxUSD": {
         "gauge": "0xcF904d377604bCCcB328e51204CA30203F635259"
+      },
+      "fxUSD+crvUSD": {
+        "gauge": "0x341a625BdCe7f6F935A9A6EC4dc126049e6ae32C"
       }
     },
     "StakingGauge": {
