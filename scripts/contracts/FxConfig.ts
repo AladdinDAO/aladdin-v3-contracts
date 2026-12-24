@@ -231,6 +231,7 @@ export const DeployedGauges: {
   },
   "fxUSD+crvUSD": {
     token: TOKENS["CURVE_S_NG_fxUSD/crvUSD_1091"].address,
+    rewarder: "0x406Dc682f407500eE5cC9DA4922fC6071ca2854b",
     immutable: false,
     harvesterRatio: ethers.parseUnits("0.01", 9), // 1%
     managerRatio: ethers.parseUnits("0.01", 9), // 1%
